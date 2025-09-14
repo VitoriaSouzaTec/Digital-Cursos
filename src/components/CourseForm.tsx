@@ -133,7 +133,7 @@ export function CourseForm({ course, onSubmit, onCancel }: CourseFormProps) {
 
             <div className="space-y-2">
               <Label htmlFor="level">Nível</Label>
-              <Select value={formData.level} onValueChange={(value) => handleChange('level', value as any)}>
+              <Select value={formData.level} onValueChange={(value) => handleChange('level', value as never)}>
                 <SelectTrigger className="bg-background border-border">
                   <SelectValue />
                 </SelectTrigger>
